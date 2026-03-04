@@ -1,0 +1,9 @@
+Q1 : Réponse B) Protéger l'intégrité des données
+
+Q2 : Réponse B) Accessible dans la classe et ses classes dérivées
+
+Q3 : Réponse B)  L'héritage
+
+Q4 : Réponse B) Utiliser le mot-clé virtual dans la classe de base
+
+Q5 : Réponse C) Une méthode virtuelle pure (= 0)
